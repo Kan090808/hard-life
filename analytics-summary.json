@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "source": "posthog",
+  "timezone": "Asia/Taipei",
+  "generatedAt": "2026-12-26T19:09:39.315Z",
+  "syncedUntil": "2026-12-26T18:59:39.315Z",
+  "todayStart": "2026-12-26T16:00:00.000Z",
+  "todayEnd": "2026-12-27T16:00:00.000Z",
+  "totalPlayers": 17,
+  "playersToday": 0,
+  "totalStarts": 110,
+  "startsToday": 0,
+  "totalBurnouts": 16,
+  "burnoutsToday": 0,
+  "totalClears": 11,
+  "clearsToday": 0
+}
